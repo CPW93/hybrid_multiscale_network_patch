@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Understanding and Managing Frogeye Leaf Spot through Network-Based Modeling in Soybean"
+title: "A Hybrid Multiscale Network-Patch Framework for Disease Dynamics and Management: Application to Frogeye Leaf Spot in Soybean"
 message: "If you use this code, please cite the repository."
 authors:
   - family-names: Weerarathna

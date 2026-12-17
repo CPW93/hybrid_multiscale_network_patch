@@ -1,17 +1,16 @@
-# FLS_Disease
+# Hybrid_Multiscale_Network_Patch
 
 ## Citation
 
 If you use this code in your research, please cite:
 
 Weerarathna, C., Le, T., & Wang, J. (2026).
-Understanding and Managing Frogeye Leaf Spot through Network-Based Modeling in Soybean.
-
+A Hybrid Multiscale Network-Patch Framework for Disease Dynamics and Management: Application to Frogeye Leaf Spot in Soybean.
 BibTeX:
 
 @article{weerarathna2026seir,
   author = {Weerarathna, Chinthaka and Le, Thien and Wang, Jin},
-  title = {Understanding and Managing Frogeye Leaf Spot through Network-Based Modeling in Soybean},
+  title = {A Hybrid Multiscale Network-Patch Framework for Disease Dynamics and Management: Application to Frogeye Leaf Spot in Soybean},
   year = {2026}
 }
 
